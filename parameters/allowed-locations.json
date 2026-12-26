@@ -1,0 +1,8 @@
+{
+  "listOfAllowedLocations": {
+    "value": ["eastus", "eastus2"]
+  },
+  "effect": {
+    "value": "Deny"
+  }
+}

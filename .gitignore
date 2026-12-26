@@ -1,0 +1,21 @@
+# Private environment configuration
+*.local.bicepparam
+*.local.fish
+.env
+.env.*
+
+# User provisioning files
+*bulk-users.csv
+identity/users.csv
+
+# Private budget configuration
+parameters/monthly-budget.json
+
+# Generated ARM templates
+infrastructure/*.json
+tests/vm-policy-test.json
+
+# Editor temporary files
+*.swp
+*.swo
+*~
